@@ -1,3 +1,4 @@
+package JAVA_QUESTION.OOPs;
 public class ENCAPSULATION {
     public static void main(String[] args) {
        
